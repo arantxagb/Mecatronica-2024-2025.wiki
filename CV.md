@@ -12,7 +12,5 @@ He estado en varias compañías, primero serví a Amaram pero cuando éste me tr
 
 ### Mis intereses
 
-Mi 
-***
-interés principal es que acabe la guerra, aunque con esto de los fusionados cada vez parece más dificil.
+Mi interés principal es que acabe la guerra, aunque con esto de los fusionados cada vez parece más dificil.
 
