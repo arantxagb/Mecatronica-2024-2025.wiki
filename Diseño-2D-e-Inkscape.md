@@ -20,5 +20,16 @@
 
 # InkScape
 
+Tras descargarnos InkScape lo abrimos:
+
+![image](https://github.com/user-attachments/assets/e0e687e2-89be-4478-b83a-5bf034ded615)
+
+Este ha sido mi primer diseño:
+
+![image](https://github.com/user-attachments/assets/ce9f8a2d-e11a-4abe-a761-6f29b60b51f4)
+
+Esto ha sido mi intento de robot:
+
+![image](https://github.com/user-attachments/assets/5eeb2034-f9e2-4067-836a-aa2984ed83a2)
 
 
