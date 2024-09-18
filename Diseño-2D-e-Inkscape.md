@@ -50,3 +50,6 @@ Ahora le pongo relleno:
 ![image](https://github.com/user-attachments/assets/155d4f2d-db92-4ce1-8dff-678be121efb5)
 
 Y ahora le quitamos el relleno:
+
+![image](https://github.com/user-attachments/assets/091f7cf4-bf89-4d51-85b9-66a80219e9c6)
+
