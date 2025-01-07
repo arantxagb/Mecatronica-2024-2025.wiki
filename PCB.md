@@ -1,4 +1,4 @@
-## Lo que he aprendido sobre Circuitos y Medición de Continuidad: Un Viaje de Aprendizaje
+## Lo que he aprendido sobre Circuitos y Medición de Continuidad:
 
 Hoy quiero compartir lo que he aprendido sobre la medición de continuidad, el uso del polímetro y el diseño de circuitos electrónicos. Estos conceptos son fundamentales cuando trabajamos con circuitos reales, ya sea para construir un prototipo o para diagnosticar problemas en sistemas ya montados. 
 
