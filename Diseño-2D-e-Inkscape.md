@@ -36,39 +36,48 @@ El formato **SVG (Scalable Vector Graphics)** es un estándar internacional basa
 </svg>
 ```
 
-
-
 3. **Círculo y elipse:**
     Dibujar un círculo o una elipse requiere especificar el centro (cx, cy) y el radio (r o rx/ry). Es sorprendente cómo algo tan básico puede ser el inicio de un diseño complejo.
 
 - Círculo:
+```xml
 <svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
     <circle cx="100" cy="100" r="50" fill="blue" />
 </svg>
+```
+
 - Elipse:
+```xml
 <svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
     <ellipse cx="150" cy="100" rx="100" ry="50" fill="green" />
 </svg>
-
+```
 
 4. **Línea recta y triángulo:**
     Las líneas (<line>) y los polígonos (<polygon>) permiten crear formas simples y también combinaciones más sofisticadas.
 - Linea:
+```xml
 <svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
     <line x1="20" y1="20" x2="180" y2="180" stroke="red" stroke-width="2" />
 </svg>
+```
+
 - Triángulo:
+```xml
 <svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
     <polygon points="100,20 20,180 180,180" fill="purple" />
 </svg>
+```
 
 
 5. **Multilíneas y formas libres:**
     La etiqueta <polyline> es perfecta para unir múltiples puntos en una misma figura.
 - Polilínea:
+```xml
 <svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
     <polyline points="10,50 50,150 150,50 200,150" fill="none" stroke="black" stroke-width="2" />
 </svg>
+```
 
 
 ### La importancia de practicar con SVG
