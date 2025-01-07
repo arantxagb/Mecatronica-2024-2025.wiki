@@ -83,9 +83,12 @@ El formato **SVG (Scalable Vector Graphics)** es un estándar internacional basa
 ### La importancia de practicar con SVG
 
 Editar y experimentar con SVG en editores de texto como VSCode, junto con la visualización en un navegador, es una forma rápida de entender cómo funcionan los parámetros. Además, los archivos SVG son ligeros, escalables y ampliamente compatibles, haciéndolos ideales para diseño web y aplicaciones.
-Conclusión
 
-Este viaje al diseño 2D y gráficos vectoriales me recordó que la tecnología no solo es funcional, sino también un lienzo para la creatividad. SVG es una herramienta poderosa y flexible, perfecta para cualquier diseñador o programador que quiera explorar el mundo del arte digital. Estoy emocionada por seguir practicando con Inkscape y crear diseños que sean tan funcionales como hermosos. ¡A seguir aprendiendo! 🌟
+### Conclusión
+
+SVG es una herramienta poderosa y flexible, perfecta para cualquier diseñador o programador que quiera explorar el mundo del arte digital. Estoy emocionada por seguir practicando con Inkscape y crear diseños que sean tan funcionales como hermosos. ¡A seguir aprendiendo! 
+
+
 
 - Para el primer ejercicio hemos tenido que hacer otro svg:
 
