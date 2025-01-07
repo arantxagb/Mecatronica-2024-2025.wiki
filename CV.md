@@ -14,23 +14,5 @@ He estado en varias compañías, primero serví a Amaram pero cuando éste me tr
 
 Mi interés principal es que acabe la guerra, aunque con esto de los fusionados cada vez parece más dificil.
 
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-\/
-
 (Debo aclarar aquí que este currículum era para practicar MarkDown y que obviamente NO he ido a la guerra)
 
